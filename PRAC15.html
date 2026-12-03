@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Pseudo Classes and Elements</title>
+<style>
+* {
+   box-sizing: border-box;
+   font-family: Arial, sans-serif;
+}
+body {
+   background-color: #f4f6f9;
+   padding: 30px;
+}
+h1 {
+   text-align: center;
+   color: navy;
+   margin-bottom: 30px;
+}
+a {
+   display: inline-block;
+   background-color: navy;
+   color: white;
+   padding: 12px 25px;
+   text-decoration: none;
+   border-radius: 5px;
+}
+a:hover {
+   background-color: royalblue;
+}
+a:active {
+   background-color: red;
+}
+input:focus {
+   border: 2px solid blue;
+   outline: none;
+}
+li:first-child {
+   color: green;
+}
+li:last-child {
+   color: red;
+}
+li:nth-child(2) {
+   color: blue;
+}
+h2::before {
+   content: ". ";
+   color: orange;
+}
+h2::after {
+   content: " .";
+   color: orange;
+}
+p::first-letter {
+   font-size: 30px;
+   color: red;
+   font-weight: bold;
+}
+p::first-line {
+   font-weight: bold;
+}
+.box {
+   background: white;
+   padding: 25px;
+   margin: 20px auto;
+   max-width: 600px;
+   border-radius: 10px;
+}
+::selection {
+   background-color: yellow;
+   color: black;
+}
+</style>
+</head>
+<body>
+<h1>CSS Pseudo Classes and Elements</h1>
+<div class="box">
+   <h2>About CSS</h2>
+   <p>CSS is used to style webpages and make them attractive and user friendly.</p>
+   <h2>Our Courses</h2>
+   <ul>
+       <li>HTML</li>
+       <li>CSS</li>
+       <li>JavaScript</li>
+   </ul>
+   <br>
+   <h2>Contact Form</h2>
+   <input type="text" placeholder="Enter your name">
+   <br><br>
+   <a href="#">Visit Website</a>
+</div>
+</body>
+</html>

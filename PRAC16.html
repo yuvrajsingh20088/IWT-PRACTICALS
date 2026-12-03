@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Transform Transition Animation</title>
+<style>
+* {
+   box-sizing: border-box;
+   font-family: Arial, sans-serif;
+}
+body {
+   background-color: #f4f6f9;
+   text-align: center;
+   padding: 30px;
+}
+h1 {
+   color: navy;
+   margin-bottom: 30px;
+}
+.container {
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   gap: 30px;
+}
+.card {
+   background-color: white;
+   width: 250px;
+   padding: 25px;
+   border-radius: 10px;
+   box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+   transition: transform 0.4s, box-shadow 0.4s;
+}
+.card:hover {
+   transform: translateY(-10px) scale(1.05);
+   box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.card img {
+   width: 100%;
+   height: 150px;
+   object-fit: cover;
+   border-radius: 8px;
+   transition: transform 0.5s;
+}
+.card img:hover {
+   transform: rotate(5deg) scale(1.05);
+}
+button {
+   background-color: navy;
+   color: white;
+   border: none;
+   padding: 12px 25px;
+   margin-top: 20px;
+   cursor: pointer;
+   transition: background-color 0.4s, transform 0.4s;
+}
+button:hover {
+   background-color: royalblue;
+   transform: scale(1.1);
+}
+.animated-box {
+   width: 100px;
+   height: 100px;
+   background-color: crimson;
+   margin: 50px auto;
+   animation: move 3s infinite alternate;
+}
+@keyframes move {
+   0% {
+       transform: translateX(-100px) rotate(0deg);
+       background-color: crimson;
+   }
+   50% {
+       transform: translateX(0px) rotate(180deg);
+       background-color: orange;
+   }
+   100% {
+       transform: translateX(100px) rotate(360deg);
+       background-color: green;
+   }
+}
+</style>
+</head>
+<body>
+<h1>CSS Transforms, Transitions and Animations</h1>
+<main class="container">
+   <div class="card">
+       <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Computer and workspace">
+       <h2>Technology</h2>
+       <p>Explore modern technology.</p>
+       <button>Explore</button>
+   </div>
+   <div class="card">
+       <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Laptop with programming code">
+       <h2>Programming</h2>
+       <p>Learn programming skills.</p>
+       <button>Learn More</button>
+   </div>
+</main>
+<h2>CSS Keyframe Animation</h2>
+<div class="animated-box"></div>
+</body>
+</html>

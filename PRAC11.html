@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Selectors and Specificity</title>
+<style>
+body {
+   font-family: Arial, sans-serif;
+   background-color: #f4f6f9;
+   margin: 0;
+   padding: 20px;
+}
+h1 {
+   color: navy;
+   text-align: center;
+}
+.student {
+   background-color: white;
+   padding: 20px;
+   margin: 20px auto;
+   width: 70%;
+   border-radius: 10px;
+}
+#name {
+   color: green;
+   font-size: 24px;
+}
+input[type="text"] {
+   border: 2px solid blue;
+   padding: 10px;
+}
+.student p {
+   color: purple;
+   font-size: 17px;
+}
+p {
+   color: red;
+}
+#special {
+   color: darkorange;
+}
+button {
+   background-color: navy;
+   color: white;
+   padding: 10px 20px;
+   border: none;
+   cursor: pointer;
+}
+</style>
+</head>
+<body>
+<h1>Student Profile</h1>
+<div class="student">
+   <h2 id=“name">Yuvraj Singh</h2>
+   <p>Course: B.Tech Computer Science</p>
+   <p>College: Chitkara University</p>
+   <p id="special">Year: First Year</p>
+   <label for="email">Email:</label>
+   <input type="text" id="email" placeholder="Enter email">
+   <br><br>
+   <button>View Profile</button>
+</div>
+</body>
+</html>
